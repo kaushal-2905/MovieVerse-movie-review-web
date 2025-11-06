@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="shortcut icon" href="form1.png">
+  <title>MovieVerse User Review</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body class="main-body p-4">
+  <div class="container form-container shadow-lg p-4 rounded-4 bg-white">
+    <h3 class="mb-4 text-primary fw-bold heading">🎬 <span>MovieVerse - Share Your Movie Preferences</span></h3>
+
+    <form id="reviewForm">
+      <div class="mb-3">
+        <label>Name:</label>
+        <input type="text" class="form-control" name="name" placeholder="Hey, what’s your name?" required />
+      </div>
+      <div class="mb-3">
+        <label>Email:</label>
+        <input type="email" class="form-control" name="email" placeholder="An address for the cloud messengers, please?" required />
+      </div>
+      <div class="mb-3">
+        <label>Gender:</label><br/>
+        <div class="form-check form-check-inline">
+          <input class="form-check-input" type="radio" name="gender" value="Male" required />
+          <label class="form-check-label">Male</label>
+        </div>
+        <div class="form-check form-check-inline">
+          <input class="form-check-input" type="radio" name="gender" value="Female" />
+          <label class="form-check-label">Female</label>
+        </div>
+      </div>
+      <div class="mb-3">
+        <label>What kind of movies do you never get tired of?</label>
+        <div class="dropdown">
+          <input type="text" class="form-control" id="multiInput" placeholder="Your Favorite Movie Genres..." readonly required>
+          <ul class="dropdown-menu w-100" id="dropdownList">
+            <li><label class="dropdown-item"><input type="checkbox" value="Action"> Action</label></li>
+            <li><label class="dropdown-item"><input type="checkbox" value="Drama"> Drama</label></li>
+            <li><label class="dropdown-item"><input type="checkbox" value="Comedy"> Comedy</label></li>
+            <li><label class="dropdown-item"><input type="checkbox" value="Rom-Com"> Rom-Com</label></li>
+            <li><label class="dropdown-item"><input type="checkbox" value="Horror"> Horror</label></li>
+            <li><label class="dropdown-item"><input type="checkbox" value="Romance"> Romance</label></li>
+            <li><label class="dropdown-item"><input type="checkbox" value="Thriller"> Thriller</label></li>
+            <li><label class="dropdown-item"><input type="checkbox" value="Sci-Fi"> Sci-Fi</label></li>
+            <li><label class="dropdown-item"><input type="checkbox" value="Fantasy"> Fantasy</label></li>
+            <li><label class="dropdown-item"><input type="checkbox" value="Mystery"> Mystery</label></li>
+            <li><label class="dropdown-item"><input type="checkbox" value="Adventure"> Adventure</label></li>
+          </ul>
+          <input type="hidden" name="genres" id="genresHidden">
+        </div>
+    </div>
+
+      <div class="mb-3">
+        <label>What makes you fall in love with a story on screen?</label>
+        <textarea class="form-control" name="likes" placeholder="Share your thoughts here..." required></textarea>
+      </div>
+      <div class="mb-3">
+        <label>What movie styles make you say ‘no thanks’?</label>
+        <textarea class="form-control" name="dislikes" placeholder="Share your thoughts here..." required></textarea>
+      </div>
+      <div class="mb-3">
+        <label>Any additional suggestions for us?</label>
+        <textarea class="form-control" name="suggestions" placeholder="Share your thoughts here..."></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary me-2">Submit</button>
+      <button type="button" class="btn btn-secondary" onclick="fetchReviews()">Show Community Reviews</button>
+    </form>
+
+    
+<script>
+  const input = document.getElementById("multiInput");
+  const dropdown = document.getElementById("dropdownList");
+
+  input.onclick = () => dropdown.classList.toggle("show");
+
+  dropdown.onchange = () => {
+    const checked = dropdown.querySelectorAll("input:checked");
+    input.value = [...checked].map(c => c.value).join(', ');
+  };
+
+  document.addEventListener("click", e => {
+    if (!e.target.closest(".dropdown")) dropdown.classList.remove("show");
+  });
+
+  document.getElementById("reviewForm").addEventListener("submit", function(e) {
+    e.preventDefault(); // stop default form submit
+    // (optional: add AJAX/MongoDB saving code here)
+    window.location.href = "reviews.html"; // redirect
+  });
+</script>
+<script src="form-script.js"></script>
+</body>
+</html>

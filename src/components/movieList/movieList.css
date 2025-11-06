@@ -1,0 +1,19 @@
+.movie__list {
+    padding: 0 3rem 3rem 3rem;
+}
+
+.list__title {
+font-size: 1.75rem;
+margin:  2.5rem;
+padding: 5px 0;
+border-radius: 30px;
+background: linear-gradient(to right,red,blue);
+color: white;
+text-align: center;
+}
+
+.list__cards {
+    display: flex;
+    flex-wrap: wrap ;
+    justify-content: center;
+}

@@ -1,0 +1,38 @@
+body {
+  background: linear-gradient(to right, #00c9ff, #92fe9d);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.container {
+  max-width: 900px;
+}
+
+.card-review {
+  background: #ffffff;
+  border-left: 5px solid #0d6efd;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+  border-radius: 12px;
+  padding: 1.2rem;
+  margin-bottom: 1rem;
+  transition: transform 0.2s ease-in-out;
+}
+
+.card-review:hover {
+  transform: scale(1.02);
+}
+
+.btn-group-custom {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+h3 {
+  font-weight: 700;
+}
+
+.highlight {
+  background: linear-gradient(to right, #00c9ff, #92fe9d);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Community Reviews</title>
+  <link rel="shortcut icon" href="community-logo.png">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="reviews.css" />
+</head>
+<body class="p-4">
+  <div class="container bg-white shadow-lg rounded-4 p-4">
+    <h3 class="mb-4 text-primary">🌟 <span class="highlight">MovieVerse - Community Reviews</span></h3>
+
+    <div id="reviewsList">Loading reviews...</div>
+
+    <div class="btn-group-custom">
+      <a href="form.html" class="btn btn-outline-success">✍️ Review Form</a>
+      <a href="/" class="btn btn-outline-info d-flex align-items-center gap-2">
+        <img src="mv1-removebg-preview.png" alt="Logo" width="24" height="24" style="border-radius: 4px;" />Back to Website
+    </a>
+
+    </div>
+  </div>
+
+  <script>
+    async function loadReviews() {
+      try {
+        const res = await fetch("http://localhost:5000/api/reviews");
+        const reviews = await res.json();
+
+        let output = "";
+        reviews.forEach(r => {
+          output += `
+            <div class="card-review">
+              <h5>${r.name} <small class="text-muted">(${r.gender})</small></h5>
+              <p><strong>Email:</strong> ${r.email}</p>
+              <p><strong>🎞️ Favorite Genres:</strong> ${r.genres}</p>
+              <p><strong>💖 Likes:</strong> ${r.likes}</p>
+              <p><strong>🙅 Dislikes:</strong> ${r.dislikes}</p>
+              <p><strong>💡 Suggestions:</strong> ${r.suggestions || "N/A"}</p>
+            </div>
+          `;
+        });
+
+        document.getElementById("reviewsList").innerHTML = output;
+      } catch (err) {
+        document.getElementById("reviewsList").innerHTML = `<div class="alert alert-danger">Failed to load reviews.</div>`;
+        console.error(err);
+      }
+    }
+
+    loadReviews();
+  </script>
+</body>
+</html>

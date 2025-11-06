@@ -1,0 +1,100 @@
+/* body {
+  background-color: #f8f9fa;
+}
+textarea {
+  resize: none;
+}
+#reviewsContainer li {
+  margin-bottom: 10px;
+}
+.dropdown-menu {
+  max-height: 200px;
+  overflow-y: auto;
+}
+.form-control[readonly] {
+  cursor: pointer;
+  background-color: #fff;
+} */
+
+
+
+/* Background Gradient */
+
+.main-body {
+  /* background: linear-gradient(135deg, deeppink 0%, blueviolet 100%); */
+  /* background: linear-gradient(to right, #00c9ff, #92fe9d); */
+  background: linear-gradient(to right, #fc466b, #3f5efb);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Form Container */
+.form-container {
+  max-width: 700px;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading Styles */
+.heading span {
+  font-size: 1.8rem;
+  background: linear-gradient(to right, red 0%, blue 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-align: center;
+  margin-bottom: 20px;
+} 
+
+/* Inputs and Textareas */
+.form-control, .form-check-input {
+  border-radius: 10px;
+}
+
+/* Headings and Labels */
+label {
+  font-weight: 600;
+}
+
+/* Button Styles */
+.btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: none;
+  border-radius: 12px;
+  padding: 10px 20px;
+  font-weight: 500;
+}
+
+.btn-secondary {
+  background: linear-gradient(135deg, #43cea2 0%, #185a9d 100%);
+  border: none;
+  border-radius: 12px;
+  padding: 10px 20px;
+  font-weight: 500;
+}
+
+/* Dropdown Enhancements */
+.dropdown-menu {
+  max-height: 200px;
+  overflow-y: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.form-control[readonly] {
+  cursor: pointer;
+  background-color: #f9f9f9;
+  border: 1px solid #ced4da;
+}
+
+/* Review List Styling */
+#reviewsContainer li {
+  background-color: #f3f4f6;
+  border: none;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  padding: 12px;
+}

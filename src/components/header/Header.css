@@ -1,0 +1,60 @@
+:root{
+    --primary-color: white;
+    --secondary-color: black;
+}
+
+.dark-mode {
+    --primary-color: black;
+    --secondary-color: white;
+}
+
+#icon{
+    width: 30px;
+    height: 30px;
+    margin-right: 10px;
+    cursor: pointer;
+    background-color: var(--primary-color);
+}
+
+.header {
+    margin: 0 2.5rem;
+    padding: .5rem 0;
+    align-items: center;
+    display: flex;
+    justify-content:space-between;
+    background-color: var(--primary-color);
+}
+
+.headerLeft {
+    display: flex;
+    align-items: center;
+
+}
+
+.headerRight {
+    display: flex;
+    align-items: center;
+}
+
+a > span{
+    margin: 0 30px;
+    font-size: 1.3rem;
+    cursor: pointer;
+    color: var(--secondary-color);
+    font-weight: bolder;
+}
+
+a > span:hover {
+    background: linear-gradient(to right,red,blue);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.header__icon {
+    width: 150px;
+    cursor: pointer;
+}
+
+.user__avatar {
+    font-size: 2rem;
+}

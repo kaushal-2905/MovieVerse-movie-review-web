@@ -1,0 +1,6 @@
+.App {
+  background-color: var(--primary-color);
+  color: var(--secondary-color);
+  font-family: sans-serif;
+}
+

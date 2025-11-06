@@ -1,0 +1,32 @@
+
+// const Header = () => {
+
+//     return (
+//         <div className="header">
+//             <div className="headerLeft">
+//                 <Link to="/"><img className="header__icon" src={logo} /></Link>
+//             </div>
+//             <div className="headerRight">
+//                 <Link to="/movies/popular" style={{textDecoration: "none"}}><span>Popular</span></Link>
+//                 <Link to="/movies/top_rated" style={{textDecoration: "none"}}><span>Top Rated</span></Link>
+//                 <Link to="/movies/upcoming" style={{textDecoration: "none"}}><span>Upcoming</span></Link>
+//                 {/* <Link to="/form.html" style={{textDecoration: "none"}}><span>Share your Thoughts</span></Link> */}
+//                 <a href="/form.html" style={{ textDecoration: 'none' }}><span>Share your Thoughts</span></a>
+//                 <img id="icon" src={moonIcon} />
+
+//             </div>
+//         </div>
+//     )
+// }
+
+// {
+//     var icon = document.getElementById("icon");
+//     icon.onclick = function() {
+//         document.body.classList.toggle("dark-mode");
+//         if (document.body.classList.contains("dark-mode")) {
+//             icon.src = sunIcon;
+//         } else {
+//             icon.src = moonIcon;
+//         }
+//     }
+// }
